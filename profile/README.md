@@ -81,10 +81,37 @@ flowchart LR
 
 ## Equipe
 
-| Nome | RM |
-|------|----|
-| Eric Kang | 572575 |
-| Guilherme Tomé Nogueira | 570144 |
-| Lucas de Andrade Astorini | 569119 |
-| Sabrina Lopes da Silva | 571870 |
-| Sofia Satomi Hagio | 569120 |
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/Erichww"><img src="https://github.com/Erichww.png?size=200" width="100" alt="Foto de perfil de Eric Kang" /></a><br />
+      <b>Eric Kang</b><br />
+      <sub>RM 572575</sub><br />
+      <sub><a href="https://github.com/Erichww">@Erichww</a></sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/GTomeN"><img src="https://github.com/GTomeN.png?size=200" width="100" alt="Foto de perfil de Guilherme Tomé Nogueira" /></a><br />
+      <b>Guilherme Tomé Nogueira</b><br />
+      <sub>RM 570144</sub><br />
+      <sub><a href="https://github.com/GTomeN">@GTomeN</a></sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/astorini"><img src="https://github.com/astorini.png?size=200" width="100" alt="Foto de perfil de Lucas de Andrade Astorini" /></a><br />
+      <b>Lucas de Andrade Astorini</b><br />
+      <sub>RM 569119</sub><br />
+      <sub><a href="https://github.com/astorini">@astorini</a></sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/pgasaabyy"><img src="https://github.com/pgasaabyy.png?size=200" width="100" alt="Foto de perfil de Sabrina Lopes da Silva" /></a><br />
+      <b>Sabrina Lopes da Silva</b><br />
+      <sub>RM 571870</sub><br />
+      <sub><a href="https://github.com/pgasaabyy">@pgasaabyy</a></sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/SofiaHagio"><img src="https://github.com/SofiaHagio.png?size=200" width="100" alt="Foto de perfil de Sofia Satomi Hagio" /></a><br />
+      <b>Sofia Satomi Hagio</b><br />
+      <sub>RM 569120</sub><br />
+      <sub><a href="https://github.com/SofiaHagio">@SofiaHagio</a></sub>
+    </td>
+  </tr>
+</table>
